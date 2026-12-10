@@ -4,8 +4,8 @@ Este es un portal web moderno, interactivo y responsivo desarrollado para facili
 
 El sitio está estructurado para que los representantes de las organizaciones puedan entender de forma intuitiva, interactiva y paso a paso el trámite de inscripción, descargar los formatos oficiales y simular el llenado de su solicitud.
 
----
-
+Desarrollado para la promoción de la seguridad vial y el fortalecimiento de la cultura de prevención de siniestros de tránsito en las organizaciones.
+<!--
 ## 🛠️ Tecnologías Utilizadas
 
 - **HTML5**: Estructura semántica, clara y accesible.
@@ -13,8 +13,6 @@ El sitio está estructurado para que los representantes de las organizaciones pu
   - Diseño moderno con variables CSS, animaciones fluidas, y diseño totalmente responsivo (Flexbox y Grid).
   - Estética premium con efectos de *glassmorphic* y una paleta de colores oficial adaptada.
 - **JavaScript (ES6+)**: Interactividad del asistente de pasos, simulador de formulario, checklist y buscador de FAQs.
-
----
 
 ## 📦 Cómo Ejecutar el Proyecto Localmente
 
@@ -25,7 +23,6 @@ Puesto que el proyecto está desarrollado con tecnologías web estándar (HTML/C
 3. Haz clic derecho sobre el archivo `index.html` y selecciona **Open with Live Server**.
 4. ¡Listo! El portal web interactivo se abrirá en tu navegador en la dirección `http://127.0.0.1:5500/`.
 
----
 
 ## 📂 Estructura de Archivos del Repositorio
 
@@ -33,7 +30,4 @@ Puesto que el proyecto está desarrollado con tecnologías web estándar (HTML/C
 - `styles.css`: Estilos visuales, animaciones y diseño responsivo.
 - `script.js`: Interactividad de los módulos del portal.
 - Documentos de Soporte y Logos (archivos PDF, Word y JPG/PNG incluidos en la carpeta).
-
----
-
-Desarrollado para la promoción de la seguridad vial y el fortalecimiento de la cultura de prevención de siniestros de tránsito en las organizaciones.
+-->
